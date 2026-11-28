@@ -1,30 +1,5 @@
 {
-  "newListings": [
-    {
-      "address": "Annestad Vagnmakarebyn 5 a",
-      "area": "3 rum · 84 kvm",
-      "price": "1 795 000 kr",
-      "image": "https://media.fastighetsbyran.se/51193909.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3615504",
-      "status": "Till salu"
-    },
-    {
-      "address": "Lindeborg Axel Danielssons väg",
-      "area": "4 rum · 104 kvm",
-      "price": "522 2 995 000 kr",
-      "image": "https://media.fastighetsbyran.se/36925799.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2733769",
-      "status": "Till salu"
-    },
-    {
-      "address": "Västra Hamnen Bomgatan",
-      "area": "2 rum · 51 kvm",
-      "price": "16 2 250 000 kr",
-      "image": "https://media.fastighetsbyran.se/51186119.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3611186",
-      "status": "Till salu"
-    }
-  ],
+  "newListings": [],
   "soldListings": [
     {
       "address": "Exempelgatan 1, Malmö",
@@ -72,7 +47,7 @@
       "price": "6 2 295 000 kr"
     }
   ],
-  "updatedAt": "2026-11-28T17:33:22+00:00",
+  "updatedAt": "2026-11-28T23:41:32+00:00",
   "sourceStatus": {
     "sold": "manual (1 entries)",
     "listings": "ok; pages=4; properties=136; bids=5"
