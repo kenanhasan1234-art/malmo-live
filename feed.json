@@ -1,22 +1,5 @@
 {
-  "newListings": [
-    {
-      "address": "Nobeltorget Nobelvägen",
-      "area": "1.5 rum · 41.3 kvm",
-      "price": "87 1 295 000 kr",
-      "image": "https://media.fastighetsbyran.se/51203679.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=1953545",
-      "status": "Till salu"
-    },
-    {
-      "address": "Östra Sorgenfri Kiviksgatan 9B",
-      "area": "2 rum · 53 kvm",
-      "price": "1 095 000 kr",
-      "image": "https://media.fastighetsbyran.se/51198157.png?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3614107",
-      "status": "Till salu"
-    }
-  ],
+  "newListings": [],
   "soldListings": [
     {
       "address": "Exempelgatan 1, Malmö",
@@ -64,7 +47,7 @@
       "price": "6 2 295 000 kr"
     }
   ],
-  "updatedAt": "2026-11-29T17:52:44+00:00",
+  "updatedAt": "2026-11-30T00:17:57+00:00",
   "sourceStatus": {
     "sold": "manual (1 entries)",
     "listings": "ok; pages=4; properties=136; bids=5"
