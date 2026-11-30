@@ -1,5 +1,14 @@
 {
-  "newListings": [],
+  "newListings": [
+    {
+      "address": "Blekingsborg Blekingsborgsgatan 3E",
+      "area": "1 rum · 39.5 kvm",
+      "price": "1 050 000 kr",
+      "image": "https://media.fastighetsbyran.se/50825714.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3586932",
+      "status": "Till salu"
+    }
+  ],
   "soldListings": [
     {
       "address": "Exempelgatan 1, Malmö",
@@ -12,13 +21,6 @@
   ],
   "bids": [
     {
-      "address": "Gamla Rosengård Clematisgatan",
-      "status": "Budgivning pågår",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3279985",
-      "image": "https://media.fastighetsbyran.se/51182783.png?Bredd=500",
-      "price": "8 5 999 000 kr"
-    },
-    {
       "address": "Gyllins Trädgård Bullerbygatan",
       "status": "Budgivning pågår",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2831015",
@@ -26,11 +28,25 @@
       "price": "93 2 995 000 kr"
     },
     {
+      "address": "Gamla Rosengård Clematisgatan",
+      "status": "Budgivning pågår",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3279985",
+      "image": "https://media.fastighetsbyran.se/51182783.png?Bredd=500",
+      "price": "8 5 999 000 kr"
+    },
+    {
       "address": "Videdal Odonvidegatan 18b",
       "status": "Budgivning pågår",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3558329",
       "image": "https://media.fastighetsbyran.se/50981602.jpg?Bredd=500",
       "price": "3 495 000 kr"
+    },
+    {
+      "address": "Oxie Oshögavägen",
+      "status": "Budgivning pågår",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=1644362",
+      "image": "https://media.fastighetsbyran.se/51075834.jpg?Bredd=500",
+      "price": "180 1 750 000 kr"
     },
     {
       "address": "Rosengård/apelgården Von Lingens väg",
@@ -47,10 +63,10 @@
       "price": "6 2 295 000 kr"
     }
   ],
-  "updatedAt": "2026-11-30T00:17:57+00:00",
+  "updatedAt": "2026-11-30T13:42:24+00:00",
   "sourceStatus": {
     "sold": "manual (1 entries)",
-    "listings": "ok; pages=4; properties=136; bids=5"
+    "listings": "ok; pages=4; properties=137; bids=6"
   },
   "sources": {
     "listings": "https://www.fastighetsbyran.com/sv/sverige/till-salu?kon=382",
