@@ -1,11 +1,27 @@
 {
   "newListings": [
     {
-      "address": "Limhamns Sjöstad Barlastgatan",
-      "area": "2 rum · 51 kvm",
-      "price": "4 2 395 000 kr",
-      "image": "https://media.fastighetsbyran.se/47930048.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2782897",
+      "address": "Söderkulla Duvhöksgatan 4 B",
+      "area": "3 rum · 78.5 kvm",
+      "price": "1 995 000 kr",
+      "image": "https://media.fastighetsbyran.se/51223060.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3607685",
+      "status": "Till salu"
+    },
+    {
+      "address": "Almvik Soprangatan",
+      "area": "2 rum · 59 kvm",
+      "price": "6 1 295 000 kr",
+      "image": "https://media.fastighetsbyran.se/51176945.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3605955",
+      "status": "Till salu"
+    },
+    {
+      "address": "Bulltofta Ahrenbergsgatan",
+      "area": "1 rum · 39 kvm",
+      "price": "12 1 195 000 kr",
+      "image": "https://media.fastighetsbyran.se/51220984.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3608343",
       "status": "Till salu"
     }
   ],
@@ -49,6 +65,13 @@
       "price": "180 1 750 000 kr"
     },
     {
+      "address": "Gyllins Trädgård Vimmerbyvägen",
+      "status": "Budgivning pågår",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3601409",
+      "image": "https://media.fastighetsbyran.se/51036575.jpg?Bredd=500",
+      "price": "3 2 495 000 kr"
+    },
+    {
       "address": "Rosengård/apelgården Von Lingens väg",
       "status": "Budgivning pågår",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3575017",
@@ -63,10 +86,10 @@
       "price": "6 2 295 000 kr"
     }
   ],
-  "updatedAt": "2026-12-01T05:47:43+00:00",
+  "updatedAt": "2026-12-02T02:32:46+00:00",
   "sourceStatus": {
     "sold": "manual (1 entries)",
-    "listings": "ok; pages=4; properties=137; bids=6"
+    "listings": "ok; pages=4; properties=136; bids=7"
   },
   "sources": {
     "listings": "https://www.fastighetsbyran.com/sv/sverige/till-salu?kon=382",
