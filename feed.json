@@ -1,27 +1,67 @@
 {
   "newListings": [
     {
-      "address": "Söderkulla Duvhöksgatan 4 B",
-      "area": "3 rum · 78.5 kvm",
+      "address": "Triangeln Möllevångsgatan 20 C",
+      "area": "1 rum · 22.4 kvm",
+      "price": "1 395 000 kr",
+      "image": "https://media.fastighetsbyran.se/51203597.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3604293",
+      "status": "Till salu"
+    },
+    {
+      "address": "Nydala Kollegiegatan 3A",
+      "area": "2 rum · 41.5 kvm",
+      "price": "845 000 kr",
+      "image": "https://media.fastighetsbyran.se/51231031.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3612667",
+      "status": "Till salu"
+    },
+    {
+      "address": "Almvik Kvartettgatan",
+      "area": "3 rum · 80 kvm",
+      "price": "52 1 395 000 kr",
+      "image": "https://media.fastighetsbyran.se/51221002.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3613108",
+      "status": "Till salu"
+    },
+    {
+      "address": "Östra Sorgenfri Bodekullsgatan 39 A",
+      "area": "2 rum · 62.8 kvm",
+      "price": "1 795 000 kr",
+      "image": "https://media.fastighetsbyran.se/50471476.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3442599",
+      "status": "Till salu"
+    },
+    {
+      "address": "Dalaplan Västmanlandsgatan 6A",
+      "area": "1 rum · 24 kvm",
+      "price": "695 000 kr",
+      "image": "https://media.fastighetsbyran.se/49129716.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2600656",
+      "status": "Till salu"
+    },
+    {
+      "address": "Virentofta Klågerupsvägen 341D",
+      "area": "3 rum · 77 kvm",
       "price": "1 995 000 kr",
-      "image": "https://media.fastighetsbyran.se/51223060.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3607685",
+      "image": "https://media.fastighetsbyran.se/51028614.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3597472",
       "status": "Till salu"
     },
     {
-      "address": "Almvik Soprangatan",
-      "area": "2 rum · 59 kvm",
-      "price": "6 1 295 000 kr",
-      "image": "https://media.fastighetsbyran.se/51176945.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3605955",
+      "address": "Tygelsjö Gulklintsgatan",
+      "area": "5 rum · 110 kvm",
+      "price": "7 4 250 000 kr",
+      "image": "https://media.fastighetsbyran.se/51195170.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3614872",
       "status": "Till salu"
     },
     {
-      "address": "Bulltofta Ahrenbergsgatan",
-      "area": "1 rum · 39 kvm",
-      "price": "12 1 195 000 kr",
-      "image": "https://media.fastighetsbyran.se/51220984.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3608343",
+      "address": "Södertorp Konsultgatan",
+      "area": "1 rum · 25.5 kvm",
+      "price": "20 925 000 kr",
+      "image": "https://media.fastighetsbyran.se/49563571.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2958943",
       "status": "Till salu"
     }
   ],
@@ -54,15 +94,15 @@
       "address": "Videdal Odonvidegatan 18b",
       "status": "Budgivning pågår",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3558329",
-      "image": "https://media.fastighetsbyran.se/50981602.jpg?Bredd=500",
+      "image": "https://media.fastighetsbyran.se/50981565.jpg?Bredd=500",
       "price": "3 495 000 kr"
     },
     {
-      "address": "Oxie Oshögavägen",
+      "address": "Folkets Park Sölvesborgsgatan",
       "status": "Budgivning pågår",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=1644362",
-      "image": "https://media.fastighetsbyran.se/51075834.jpg?Bredd=500",
-      "price": "180 1 750 000 kr"
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3259716",
+      "image": "https://media.fastighetsbyran.se/50811428.jpg?Bredd=500",
+      "price": "10 1 995 000 kr"
     },
     {
       "address": "Gyllins Trädgård Vimmerbyvägen",
@@ -77,19 +117,12 @@
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3575017",
       "image": "https://media.fastighetsbyran.se/50889601.jpg?Bredd=500",
       "price": "13 795 000 kr"
-    },
-    {
-      "address": "Lindeborg Koristgatan",
-      "status": "Budgivning pågår",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2688599",
-      "image": "https://media.fastighetsbyran.se/50223358.jpg?Bredd=500",
-      "price": "6 2 295 000 kr"
     }
   ],
-  "updatedAt": "2026-12-02T02:32:46+00:00",
+  "updatedAt": "2026-12-03T02:19:10+00:00",
   "sourceStatus": {
     "sold": "manual (1 entries)",
-    "listings": "ok; pages=4; properties=136; bids=7"
+    "listings": "ok; pages=4; properties=136; bids=6"
   },
   "sources": {
     "listings": "https://www.fastighetsbyran.com/sv/sverige/till-salu?kon=382",
