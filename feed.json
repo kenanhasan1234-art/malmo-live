@@ -1,27 +1,19 @@
 {
   "newListings": [
     {
-      "address": "Rosengård Sjöblads väg",
-      "area": "3 rum · 81.5 kvm",
-      "price": "3 1 495 000 kr",
-      "image": "https://media.fastighetsbyran.se/51177327.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3335287",
+      "address": "Varvsstaden Neptunigatan",
+      "area": "1 rum · 34 kvm",
+      "price": "75 1 895 000 kr",
+      "image": "https://media.fastighetsbyran.se/50028678.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3521571",
       "status": "Till salu"
     },
     {
-      "address": "Södertorp Konsultgatan",
-      "area": "2 rum · 62 kvm",
-      "price": "6 1 395 000 kr",
-      "image": "https://media.fastighetsbyran.se/51203697.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3321136",
-      "status": "Till salu"
-    },
-    {
-      "address": "Segevång Kronetorpsgatan 58C",
-      "area": "2 rum · 56.5 kvm",
-      "price": "1 095 000 kr",
-      "image": "https://media.fastighetsbyran.se/51203867.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3580735",
+      "address": "Gula Höja Västra Skrävlingevägen",
+      "area": "3 rum · 80.5 kvm",
+      "price": "109 1 795 000 kr",
+      "image": "https://media.fastighetsbyran.se/51238273.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3555342",
       "status": "Till salu"
     }
   ],
@@ -51,13 +43,6 @@
       "price": "8 5 999 000 kr"
     },
     {
-      "address": "Videdal Odonvidegatan 18b",
-      "status": "Budgivning pågår",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3558329",
-      "image": "https://media.fastighetsbyran.se/50981565.jpg?Bredd=500",
-      "price": "3 495 000 kr"
-    },
-    {
       "address": "Folkets Park Sölvesborgsgatan",
       "status": "Budgivning pågår",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3259716",
@@ -72,17 +57,17 @@
       "price": "1 795 000 kr"
     },
     {
-      "address": "Rosengård/apelgården Von Lingens väg",
+      "address": "Rosengård Von Lingens väg",
       "status": "Budgivning pågår",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3575017",
       "image": "https://media.fastighetsbyran.se/50889601.jpg?Bredd=500",
       "price": "13 795 000 kr"
     }
   ],
-  "updatedAt": "2026-12-04T04:17:56+00:00",
+  "updatedAt": "2026-12-04T14:52:10+00:00",
   "sourceStatus": {
     "sold": "manual (1 entries)",
-    "listings": "ok; pages=4; properties=135; bids=6"
+    "listings": "ok; pages=4; properties=136; bids=5"
   },
   "sources": {
     "listings": "https://www.fastighetsbyran.com/sv/sverige/till-salu?kon=382",
