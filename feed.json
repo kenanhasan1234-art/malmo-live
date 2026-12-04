@@ -1,19 +1,27 @@
 {
   "newListings": [
     {
-      "address": "Varvsstaden Neptunigatan",
-      "area": "1 rum · 34 kvm",
-      "price": "75 1 895 000 kr",
-      "image": "https://media.fastighetsbyran.se/50028678.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3521571",
+      "address": "Limhamn Västra Kalkbrottsgränd 19 B",
+      "area": "2 rum · 52.5 kvm",
+      "price": "1 895 000 kr",
+      "image": "https://media.fastighetsbyran.se/51238176.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2868541",
       "status": "Till salu"
     },
     {
-      "address": "Gula Höja Västra Skrävlingevägen",
-      "area": "3 rum · 80.5 kvm",
-      "price": "109 1 795 000 kr",
-      "image": "https://media.fastighetsbyran.se/51238273.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3555342",
+      "address": "Elinelund / Elinegård Vetefältsgatan",
+      "area": "2 rum · 42 kvm",
+      "price": "11 1 850 000 kr",
+      "image": "https://media.fastighetsbyran.se/48734763.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3453743",
+      "status": "Till salu"
+    },
+    {
+      "address": "Kulladal Andersgatan 11B",
+      "area": "5 rum · 70 kvm",
+      "price": "",
+      "image": "https://media.fastighetsbyran.se/51213321.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3608629",
       "status": "Till salu"
     }
   ],
@@ -64,7 +72,7 @@
       "price": "13 795 000 kr"
     }
   ],
-  "updatedAt": "2026-12-04T14:52:10+00:00",
+  "updatedAt": "2026-12-04T22:30:44+00:00",
   "sourceStatus": {
     "sold": "manual (1 entries)",
     "listings": "ok; pages=4; properties=136; bids=5"
