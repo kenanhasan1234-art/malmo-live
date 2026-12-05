@@ -38,19 +38,12 @@
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3597603",
       "image": "https://media.fastighetsbyran.se/51075880.jpg?Bredd=500",
       "price": "1 795 000 kr"
-    },
-    {
-      "address": "Rosengård Von Lingens väg",
-      "status": "Budgivning pågår",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3575017",
-      "image": "https://media.fastighetsbyran.se/50889601.jpg?Bredd=500",
-      "price": "13 795 000 kr"
     }
   ],
-  "updatedAt": "2026-12-05T07:48:13+00:00",
+  "updatedAt": "2026-12-05T18:00:05+00:00",
   "sourceStatus": {
     "sold": "manual (1 entries)",
-    "listings": "ok; pages=4; properties=136; bids=5"
+    "listings": "ok; pages=4; properties=136; bids=4"
   },
   "sources": {
     "listings": "https://www.fastighetsbyran.com/sv/sverige/till-salu?kon=382",
