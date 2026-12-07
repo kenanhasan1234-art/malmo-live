@@ -33,6 +33,20 @@
       "price": "93 2 995 000 kr"
     },
     {
+      "address": "Östra Sorgenfri Kiviksgatan 9B",
+      "status": "Budgivning pågår",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3614107",
+      "image": "https://media.fastighetsbyran.se/51198157.png?Bredd=500",
+      "price": "1 095 000 kr"
+    },
+    {
+      "address": "Triangeln Kapellplan",
+      "status": "Budgivning pågår",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3597875",
+      "image": "https://media.fastighetsbyran.se/51135535.jpg?Bredd=500",
+      "price": "5 1 795 000 kr"
+    },
+    {
       "address": "Gamla Rosengård Clematisgatan",
       "status": "Budgivning pågår",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3279985",
@@ -40,17 +54,31 @@
       "price": "8 5 999 000 kr"
     },
     {
+      "address": "Högaholm Serenadgatan",
+      "status": "Budgivning pågår",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3458030",
+      "image": "https://media.fastighetsbyran.se/51156296.jpg?Bredd=500",
+      "price": "24 995 000 kr"
+    },
+    {
+      "address": "Bunkeflostrand Vresrosgatan",
+      "status": "Budgivning pågår",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3599642",
+      "image": "https://media.fastighetsbyran.se/50995557.jpg?Bredd=500",
+      "price": "4 9 695 000 kr"
+    },
+    {
       "address": "Folkets Park Sölvesborgsgatan",
       "status": "Budgivning pågår",
       "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3259716",
       "image": "https://media.fastighetsbyran.se/50811428.jpg?Bredd=500",
-      "price": "10 1 995 000 kr"
+      "price": "10 1 895 000 kr"
     }
   ],
-  "updatedAt": "2026-12-07T08:21:22+00:00",
+  "updatedAt": "2026-12-07T22:52:55+00:00",
   "sourceStatus": {
     "sold": "manual (1 entries)",
-    "listings": "ok; pages=4; properties=135; bids=5"
+    "listings": "ok; pages=4; properties=134; bids=9"
   },
   "sources": {
     "listings": "https://www.fastighetsbyran.com/sv/sverige/till-salu?kon=382",
