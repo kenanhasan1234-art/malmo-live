@@ -1,27 +1,11 @@
 {
   "newListings": [
     {
-      "address": "Bunkeflostrand Vagnmakarebyn 2D",
-      "area": "3.5 rum · 97.6 kvm",
-      "price": "2 195 000 kr",
-      "image": "https://media.fastighetsbyran.se/49565261.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3493729",
-      "status": "Till salu"
-    },
-    {
-      "address": "Pildammarna Bobergsängen 5A",
-      "area": "3 rum · 71.4 kvm",
-      "price": "2 495 000 kr",
-      "image": "https://media.fastighetsbyran.se/51239725.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=1858365",
-      "status": "Till salu"
-    },
-    {
-      "address": "Högaholm Serenadgatan",
-      "area": "3 rum · 72 kvm",
-      "price": "27 1 295 000 kr",
-      "image": "https://media.fastighetsbyran.se/51255228.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3612705",
+      "address": "Västra Hamnen Ankargatan",
+      "area": "3.5 rum · 79 kvm",
+      "price": "9 4 495 000 kr",
+      "image": "https://media.fastighetsbyran.se/51269543.png?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3524465",
       "status": "Till salu"
     }
   ],
@@ -93,7 +77,7 @@
       "price": "10 1 895 000 kr"
     }
   ],
-  "updatedAt": "2026-12-08T23:34:01+00:00",
+  "updatedAt": "2026-12-09T11:24:37+00:00",
   "sourceStatus": {
     "sold": "manual (1 entries)",
     "listings": "ok; pages=4; properties=134; bids=8"
