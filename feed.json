@@ -1,62 +1,5 @@
 {
-  "newListings": [
-    {
-      "address": "Kroksbäck Norrbäcksgatan",
-      "area": "3.5 rum · 85.5 kvm",
-      "price": "41 1 695 000 kr",
-      "image": "https://media.fastighetsbyran.se/51277560.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3153670",
-      "status": "Till salu"
-    },
-    {
-      "address": "Nobeltorget Brobygatan",
-      "area": "2 rum · 53 kvm",
-      "price": "3 1 675 000 kr",
-      "image": "https://media.fastighetsbyran.se/51246455.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3611990",
-      "status": "Till salu"
-    },
-    {
-      "address": "Nobeltorget Vitemöllegatan",
-      "area": "2 rum · 48.5 kvm",
-      "price": "2 1 245 000 kr",
-      "image": "https://media.fastighetsbyran.se/51269873.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3616592",
-      "status": "Till salu"
-    },
-    {
-      "address": "Almhög Solvändegatan 1A",
-      "area": "1 rum · 21.5 kvm",
-      "price": "595 000 kr",
-      "image": "https://media.fastighetsbyran.se/50622164.png?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2589370",
-      "status": "Till salu"
-    },
-    {
-      "address": "Söderkulla Ormvråksgatan",
-      "area": "1 rum · 26 kvm",
-      "price": "6 745 000 kr",
-      "image": "https://media.fastighetsbyran.se/47955412.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3386801",
-      "status": "Till salu"
-    },
-    {
-      "address": "Söderkulla Berguvsgatan 4 B",
-      "area": "3 rum · 78.5 kvm",
-      "price": "1 950 000 kr",
-      "image": "https://media.fastighetsbyran.se/51257373.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3610898",
-      "status": "Till salu"
-    },
-    {
-      "address": "Nobeltorget Amiralsgatan 87B",
-      "area": "2 rum · 52 kvm",
-      "price": "1 395 000 kr",
-      "image": "https://media.fastighetsbyran.se/51272643.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3619892",
-      "status": "Till salu"
-    }
-  ],
+  "newListings": [],
   "soldListings": [
     {
       "address": "Exempelgatan 1, Malmö",
@@ -111,7 +54,7 @@
       "price": "10 1 895 000 kr"
     }
   ],
-  "updatedAt": "2026-12-10T18:13:39+00:00",
+  "updatedAt": "2026-12-11T09:15:37+00:00",
   "sourceStatus": {
     "sold": "manual (1 entries)",
     "listings": "ok; pages=4; properties=135; bids=6"
