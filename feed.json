@@ -1,5 +1,14 @@
 {
-  "newListings": [],
+  "newListings": [
+    {
+      "address": "Östra Sorgenfri Östra Farmvägen 37B",
+      "area": "1 rum · 21 kvm",
+      "price": "695 000 kr",
+      "image": "https://media.fastighetsbyran.se/50799152.jpg?Bredd=500",
+      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3579308",
+      "status": "Till salu"
+    }
+  ],
   "soldListings": [
     {
       "address": "Exempelgatan 1, Malmö",
@@ -11,27 +20,6 @@
     }
   ],
   "bids": [
-    {
-      "address": "Nydala Kollegiegatan 3A",
-      "status": "Budgivning pågår",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3612667",
-      "image": "https://media.fastighetsbyran.se/51231031.jpg?Bredd=500",
-      "price": "845 000 kr"
-    },
-    {
-      "address": "Söderkulla Duvhöksgatan 4 B",
-      "status": "Budgivning pågår",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3607685",
-      "image": "https://media.fastighetsbyran.se/51223060.jpg?Bredd=500",
-      "price": "1 995 000 kr"
-    },
-    {
-      "address": "Gyllins Trädgård Bullerbygatan",
-      "status": "Budgivning pågår",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=2831015",
-      "image": "https://media.fastighetsbyran.se/49609577.jpg?Bredd=500",
-      "price": "93 2 995 000 kr"
-    },
     {
       "address": "Gamla Rosengård Clematisgatan",
       "status": "Budgivning pågår",
@@ -54,10 +42,10 @@
       "price": "10 1 895 000 kr"
     }
   ],
-  "updatedAt": "2026-12-11T09:15:37+00:00",
+  "updatedAt": "2026-12-12T02:34:10+00:00",
   "sourceStatus": {
     "sold": "manual (1 entries)",
-    "listings": "ok; pages=4; properties=135; bids=6"
+    "listings": "ok; pages=4; properties=134; bids=3"
   },
   "sources": {
     "listings": "https://www.fastighetsbyran.com/sv/sverige/till-salu?kon=382",
