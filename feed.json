@@ -1,14 +1,5 @@
 {
-  "newListings": [
-    {
-      "address": "Östra Sorgenfri Östra Farmvägen 37B",
-      "area": "1 rum · 21 kvm",
-      "price": "695 000 kr",
-      "image": "https://media.fastighetsbyran.se/50799152.jpg?Bredd=500",
-      "url": "https://www.fastighetsbyran.com/sv/sverige/till-salu/skane-lan/malmo-stad/objekt/?objektID=3579308",
-      "status": "Till salu"
-    }
-  ],
+  "newListings": [],
   "soldListings": [
     {
       "address": "Exempelgatan 1, Malmö",
@@ -42,7 +33,7 @@
       "price": "10 1 895 000 kr"
     }
   ],
-  "updatedAt": "2026-12-12T02:34:10+00:00",
+  "updatedAt": "2026-12-12T18:15:30+00:00",
   "sourceStatus": {
     "sold": "manual (1 entries)",
     "listings": "ok; pages=4; properties=134; bids=3"
